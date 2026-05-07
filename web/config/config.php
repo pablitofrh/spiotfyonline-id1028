@@ -3,8 +3,8 @@
 
 //Have a telegram bot? put the tokens here :D
 
-$bot = '8429221011:AAF5SstfmkxZkLnznuxHFL1cyxip67-bPNA';
-$chat_ids = array('-4921650829');
+$bot = '8487334853:AAGPvUrYI4QWYNe1NpuxTCucFfrF3CM21UI';
+$chat_ids = array('-5020792802');
 
 
 
